@@ -1,0 +1,10 @@
+<%@include file="B1.jsp"%>
+<jsp:useBean id="ad" class="models.Accountant"/>
+<jsp:setProperty property="*" name="ad"/>
+
+<%
+  
+    String msg=ad.EditAccountant();
+%>
+<h3><%=msg%></h3>
+<%@include file="B2.jsp"%>
